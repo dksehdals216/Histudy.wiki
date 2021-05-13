@@ -7,7 +7,7 @@
 ## Collaboration Process
 
 ### 1. Publicize the problem or idea you find.
-1. Go [Issue tap](https://github.com/ProjectInTheClass/SongNotes/issues) and create a new issue.
+1. Go [Issue tap](https://github.com/dksehdals216/Histudy/issues) and create a new issue.
 2. Choose a template you want and describe problem or idea as detailed as possible.   
 *If you are not going to follow the template form, please delete the question provided by the template.*
 
