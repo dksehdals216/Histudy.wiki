@@ -13,7 +13,7 @@
 
 ### 2. Wait for feedback from other members.
 - Discussion of the issue should only take place within the issue page.
-- **If you can't check someone's issue right away, be sure to tell him how long you'll check it.**
+- **If you can't check someone's issue right away, be sure to tell him/her how long you'll check it.**
 
 ### 3. Implement your issue in your local repository.
 - In GitHub Desktop, create new branch from "develop" branch.
