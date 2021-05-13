@@ -32,6 +32,7 @@
 <img width="612" alt="Screen Shot 2020-09-05 at 19 56 09" src="https://user-images.githubusercontent.com/49421142/92303647-e8128880-efb1-11ea-8486-e8d6fcfd345c.png">   
 <img width="1001" alt="Screen Shot 2020-09-05 at 19 58 46" src="https://user-images.githubusercontent.com/49421142/92303678-3c1d6d00-efb2-11ea-85e1-5a1cf0b2de1e.png">   
 ... and press the Create pull request button.   
+
 ### ***DO NOT PRESS Merge Pull Request BUTTON. Before that, you must first wait for feedback from other members.***   
 <img width="1121" alt="Screen Shot 2020-09-05 at 20 01 45" src="https://user-images.githubusercontent.com/49421142/92303717-a3d3b800-efb2-11ea-8042-dcb7ecc32ad5.png">   
 You should never merge until all members agree.
