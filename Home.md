@@ -27,7 +27,7 @@
 2. Press the Publish branch button in the main page of GitHub Desktop.
 
 ### 5. Wait for feedback from other members.
-1. Press Create Pull Request button.
+1. Press Create Pull Request button in the main page of GitHub Desktop.
 2. Check the number of your issue and mention it in Pull Request.
 <img width="612" alt="Screen Shot 2020-09-05 at 19 56 09" src="https://user-images.githubusercontent.com/49421142/92303647-e8128880-efb1-11ea-8486-e8d6fcfd345c.png">   
 <img width="1001" alt="Screen Shot 2020-09-05 at 19 58 46" src="https://user-images.githubusercontent.com/49421142/92303678-3c1d6d00-efb2-11ea-85e1-5a1cf0b2de1e.png">   
