@@ -15,7 +15,7 @@
 - Discussion of the issue should only take place within the issue page.
 - **If you can't check someone's issue right away, be sure to tell him/her how long you'll check it.**
 
-### 3. Implement your issue in your local repository.
+### 3. In your local repository, code to solve the issues you define.
 - In GitHub Desktop, create new branch from "develop" branch.
 <img width="1072" alt="Screen Shot 2020-09-05 at 19 46 15" src="https://user-images.githubusercontent.com/49421142/92303501-8271cc80-efb0-11ea-873b-9ef396dbb5a4.png">   
 - Make sure the Current Branch is your newly created branch on the GitHub Desktop and start implementing it.
